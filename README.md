@@ -58,6 +58,20 @@ pip install -r requirements.txt
 python run.py
 ```
 
+## Тесты
+
+Автотесты по тест-кейсам курсовой (pytest): геозона, остатки, HTTP-сценарии, дымовой набор.
+
+```bash
+pytest tests --ignore=tests/e2e -v
+```
+
+E2E (Selenium) — отдельно, при запущенном сервере:
+
+```bash
+SITE_PUBLIC_URL=http://127.0.0.1:5000 pytest tests/e2e -v
+```
+
 ## Демо‑аккаунты
 
 | Логин  | Пароль | Роль        |
