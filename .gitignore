@@ -11,4 +11,4 @@ __pycache__/
 *.log
 .pytest_cache/
 .DS_Store
-Thumbs.db
+Thumbs.dbdocs/presentation_assets/
